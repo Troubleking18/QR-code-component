@@ -1,0 +1,22 @@
+.container {
+    display: block;
+    width: 225px;
+    height: 350px;
+    margin: 150px auto;
+    padding:10px 10px 20px 10px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#image {
+    width: 210px;
+}
+
+body {
+    background-color:rgb(176, 194, 218);
+}
+
+p {
+    font-size: 15px;
+}
